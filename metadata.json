@@ -1,0 +1,5 @@
+{
+  "name": "Neon Catalyst: Protocol Override",
+  "description": "A high-speed, retro-futuristic FPS raycaster built with React and Canvas. Features fluid movement, procedural audio, and AI-generated tactical briefings.",
+  "requestFramePermissions": []
+}
